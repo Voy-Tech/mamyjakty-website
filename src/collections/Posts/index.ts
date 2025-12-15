@@ -82,6 +82,16 @@ export const Posts: CollectionConfig<'posts'> = {
               relationTo: 'media',
             },
             {
+              name: 'relatedVideo',
+              type: 'relationship',
+              relationTo: 'videos',
+              hasMany: false,
+              admin: {
+                position: 'sidebar',
+                description: 'Powiąż ten artykuł z filmem na YouTube.',
+              },
+            },
+            {
               name: 'content',
               type: 'richText',
               editor: lexicalEditor({

@@ -22,7 +22,9 @@
     "test:int": "cross-env NODE_OPTIONS=--no-deprecation vitest run --config ./vitest.config.mts"
   },
   "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
     "@payloadcms/admin-bar": "3.68.4",
+    "@payloadcms/db-postgres": "3.68.4",
     "@payloadcms/live-preview-react": "3.68.4",
     "@payloadcms/next": "3.68.4",
     "@payloadcms/plugin-form-builder": "3.68.4",
@@ -33,6 +35,7 @@
     "@payloadcms/richtext-lexical": "3.68.4",
     "@payloadcms/ui": "3.68.4",
     "@radix-ui/react-checkbox": "^1.0.4",
+    "@radix-ui/react-dialog": "^1.1.15",
     "@radix-ui/react-label": "^2.0.2",
     "@radix-ui/react-select": "^2.0.0",
     "@radix-ui/react-slot": "^1.0.2",
@@ -53,7 +56,7 @@
     "sharp": "0.34.2",
     "tailwind-merge": "^2.3.0",
     "tailwindcss-animate": "^1.0.7",
-    "@payloadcms/db-postgres": "3.68.4"
+    "zod": "^4.2.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.2.0",
